@@ -1,0 +1,24 @@
+{
+  "name": "nbi-biotech-database",
+  "version": "1.0.0",
+  "description": "Node.js script to process biotech company data using Groq API",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "test": "node test.js",
+    "setup-check": "node test.js"
+  },
+  "keywords": [
+    "biotech",
+    "excel",
+    "groq",
+    "api",
+    "data-processing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "xlsx": "^0.18.5",
+    "dotenv": "^16.3.1"
+  }
+}
